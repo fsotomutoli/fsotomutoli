@@ -5,7 +5,7 @@ I hold a **Diploma in Artificial Intelligence, emergent technologies and digital
 
 ## About Me
 
-- 💼 **ProdOps Specialist at Buk**
+- 💼 **Product Owner of Factoring at Banco Falabella**
 - 🧠 Exploring the intersection of **AI, automation, and business strategy**
 - 🎮 Big believer that **gamification** is the best way to build lasting habits
 - 🛠️ Actively building tools with **LLMs and Claude Code**
